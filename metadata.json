@@ -1,0 +1,6 @@
+{
+  "name": "ISRO-DMSP Agentic Disaster Response Command",
+  "description": "Agentic AI-powered multi-temporal disaster assessment, UAV-SAR georeferencing, and tactical rescue dispatch command center.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
